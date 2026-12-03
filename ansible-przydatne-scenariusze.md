@@ -374,3 +374,18 @@ Dzięki temu można zrezygnować z używania `apt_key` i wyeliminować powyższe
 ```
 
 [apt_key deprecated in Debian/Ubuntu - how to fix in Ansible](https://www.jeffgeerling.com/blog/2022/aptkey-deprecated-debianubuntu-how-fix-ansible/)
+
+## Przerywanie wykonywania playbooka
+
+W przypadku cyklicznego uruchamiania playbooka chciałem mieć możliwość wcześniejszego zakończenia jego działania, jeśli dalsze wykonywanie zadań nie jest już potrzebne.
+
+Do tego celu można wykorzystać dwa zadania:
+
+```
+- name: Flush handlers
+  ansible.builtin.meta: flush_handlers
+- name: End playbook
+  ansible.builtin.meta: end_play
+```
+
+`flush_handlers` wymusza natychmiastowe uruchomienie wszystkich oczekujących handlerów, które zostały wcześniej wyzwolone przez `notify`, ale nie zostały jeszcze wykonane.

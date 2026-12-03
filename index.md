@@ -1,6 +1,9 @@
 Hello
 =====
 
+## 2026-12
+[Ansible - Przerywanie wykonywania playbooka](ansible-przydatne-scenariusze.md#Przerywanie_wykonywania_playbooka)
+
 ## 2026-11
 [Send to Kindle - zmiana adresu email](kindle.md#Send_to_Kindle_-_zmiana_adresu_email)
 [mysql-mcp-server, sandboxec i agent AI junie](mysql-mcp-server-sandboxec-i-agent-ai-junie.md)
