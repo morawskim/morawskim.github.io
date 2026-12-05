@@ -2,6 +2,7 @@ Hello
 =====
 
 ## 2026-12
+[mysqldumpsplitter](mysqldumpsplitter.md)
 [Ansible - Przerywanie wykonywania playbooka](ansible-przydatne-scenariusze.md#Przerywanie_wykonywania_playbooka)
 
 ## 2026-11
