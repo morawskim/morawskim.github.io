@@ -2,6 +2,7 @@ Hello
 =====
 
 ## 2026-12
+[Wykorzystanie lokalnego obrazu kontenera w Knative](knative.md#Wykorzystanie_lokalnego_obrazu_kontenera_w_Knative)
 [nfpm, Golang i ldflags](nfpm-golang-i-ldflags.md)
 [mysqldumpsplitter](mysqldumpsplitter.md)
 [Ansible - Przerywanie wykonywania playbooka](ansible-przydatne-scenariusze.md#Przerywanie_wykonywania_playbooka)
