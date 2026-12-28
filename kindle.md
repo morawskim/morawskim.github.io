@@ -20,3 +20,16 @@ Postępujemy zgodnie z instrukcją.
 
 Jeśli chcemy przypisać do nowego Kindle adres e-mail używany wcześniej na starym urządzeniu, musimy najpierw zmienić adres e-mail przypisany do starego czytnika.
 Dopiero wtedy będziemy mogli przypisać zwolniony adres do nowego urządzenia.
+
+## Dodanie słownika
+
+Pobieramy plik ze słownikiem np. [Wielki słownik angielsko-polski - zastępuje słownik wbudowany w Kindle (ebook)](https://helion.pl/ksiazki/wielki-slownik-angielsko-polski-zastepuje-slownik-wbudowany-w-kindle-dariusz-jemielniak-marcin-milkowski-red,s_01jj.htm#format/e)
+
+Podłączamy Kindle do komputera za pomocą kabla USB.
+
+Plik MOBI ze słownikiem przenosimy do katalogu `documents/`.
+
+Następnie na Kindle otwieramy "Settings" -> "Device options" -> "Languages and keyboard" -> Dictionaries.
+Klikamy "English" i wybieramy nowy słownik - w tym przypadku "Wielki słownik angielsko-polski"
+
+[Nowa wersja Wielkiego słownika angielsko-polskiego dla Kindle i PocketBooka! 400 nowych haseł i ponad 8000 zmian](https://swiatczytnikow.pl/nowa-wersja-wielkiego-slownika-angielsko-polskiego-dla-kindle-i-pocketbooka/)
