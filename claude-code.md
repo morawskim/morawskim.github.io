@@ -137,7 +137,7 @@ Następnie uruchamiamy kontener, który wygeneruje dashboard:
 
 ```
 podman run --rm -it --userns=keep-id -v "$PWD":/work \
-  -w /work/claude-code-mixin tools make dashboards_out
+  -w /work/claude-code-mixin tools make build dashboards_out
 ```
 
 Po zakończeniu generowania dashboard będzie dostępny w katalogu  `./claude-code-mixin/dashboards_out`.
